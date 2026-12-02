@@ -1,7 +1,7 @@
 # ADR-001: webdefy.com is hosted on Vercel
 
 - Date: 2026-12-02 (recorded; the decision itself predates this ADR, see Context)
-- Status: accepted. **To confirm (Nick)**: that "accepted" is right.
+- Status: accepted
 
 ## Context
 
@@ -15,7 +15,6 @@ What the repo shows:
 **To confirm (Nick)**:
 
 - Why Vercel was chosen, and whether Netlify, Cloudflare Pages or others were weighed. The repo doesn't record it.
-- Which Vercel team or account and which plan the project is on.
 
 ## Decision
 
@@ -23,12 +22,13 @@ webdefy.com is hosted on Vercel.
 
 - Vercel deploys production from `main` (`CLAUDE.md`, `README.md`).
 - Every pull request gets a Vercel preview URL (`CLAUDE.md`).
+- Deploys run through Vercel's Git integration (confirmed by Nick, 2026-12-02). The repo has no deploy workflow of its own.
+- The project is in the Vercel team `digital-insight`, on the Hobby plan (confirmed by Nick, 2026-12-02).
 - `vercel.json` is the only hosting config in the repo. It sets clean URLs, no trailing slash, the redirects (`/home`, `/about`, `/clients`, `/start`, `/services`, `/work-with-us`, `/hire-us`, `/enquire`), security headers on every path (`X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`, `Strict-Transport-Security`) and one-year immutable caching on `/assets/*`.
 
 **To confirm (Nick)**:
 
 - `README.md` says DNS is on Cloudflare. Nothing in the repo shows the records, or whether Cloudflare proxies traffic or only serves DNS.
-- Whether deploys run through Vercel's Git integration or something else. The repo has no deploy workflow, so it's probably the Git integration.
 
 ## Consequences
 
