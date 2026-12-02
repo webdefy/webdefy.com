@@ -1,4 +1,4 @@
-# webdefy-site (webdefy.com)
+# webdefy.com
 
 Static site, deployed by Vercel from `main`; every pull request gets a Vercel preview URL.
 
