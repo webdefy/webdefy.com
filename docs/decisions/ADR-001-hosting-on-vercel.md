@@ -1,7 +1,7 @@
 # ADR-001: webdefy.com is hosted on Vercel
 
 - Date: 2026-12-02 (recorded; the decision itself predates this ADR, see Context)
-- Status: accepted
+- Status: accepted; superseded by ADR-002 when the Webdefy app goes live
 
 ## Context
 
