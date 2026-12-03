@@ -41,6 +41,16 @@
       "source": "/enquire",
       "destination": "/engagement-model",
       "permanent": false
+    },
+    {
+      "source": "/distilled",
+      "destination": "https://webdefy-app.bitter-wind-8f86.workers.dev/distilled/2026",
+      "permanent": false
+    },
+    {
+      "source": "/distilled/:year",
+      "destination": "https://webdefy-app.bitter-wind-8f86.workers.dev/distilled/:year",
+      "permanent": false
     }
   ],
   "headers": [
