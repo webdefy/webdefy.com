@@ -3,6 +3,8 @@
 > Webdefy is a remote, AI-first studio, started in Chennai in 2012 by Maharaj, Mohanavigneshwaran and Russel. Its first AI product for everyone is Rewind.
 
 ## Products
+- [Today's essence](https://webdefy.com/today): seven moments from 1969 to now, each with why it mattered and its source. Updated daily.
+- [What's new](https://webdefy.com/changelog): what Webdefy shipped, one piece a day.
 - [Rewind](https://webdefy.com/rewind): the internet you grew up with, one year at a time, turned into one good thing to do this week. Opens in early 2027.
 - AI CRM: coming soon.
 - AI E-com: coming soon.
